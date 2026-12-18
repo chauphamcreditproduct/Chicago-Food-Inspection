@@ -5,19 +5,6 @@ DATA 400, Dickinson College
 
 We predict whether a Chicago restaurant passes or fails a health inspection, using logistic regression and XGBoost. We use SHAP values to see which variables matter most. The project follows Okumus, Mugaloglu, and Kocak (2027), and we compare our results with theirs.
 
-## What is in this repository
-
-| File | What it is |
-| --- | --- |
-| `ChicagoLogisticCat.ipynb` | All of the analysis: cleaning, models, metrics, SHAP |
-| `data/food_inspections.csv.gz` | The data the notebook reads |
-| `make_small_data.py` | Makes that data file from the full download |
-| `requirements.txt` | Package versions |
-| `report/report.pdf` | Written report |
-| `poster/poster.pdf` | Poster |
-| `presentation/` | Slides used in class |
-| `AI_DISCLOSURE.md` | How we used generative AI |
-
 ## Data
 
 The data is the [Food Inspections](https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5) dataset from the Chicago Data Portal. Our download is named `Food_Inspections_20261022.csv` and has 317,495 rows.
